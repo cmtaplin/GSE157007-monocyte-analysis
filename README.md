@@ -1,2 +1,4 @@
 # GSE157007-monocyte-analysis
-This project ill investigate whether human monocytes from frail elderly adults show a distinct relationship between NLRP1 inflammasome expression and autophagy-related gene signatures.
+This project will investigate whether human monocytes from frail elderly adults show a distinct relationship between NLRP1 inflammasome expression and autophagy-related gene signatures. sing publicly available single-cell RNA-sequencing data from young adults, healthy elderly adults, and frail elderly adults, monocytes will be isolated and compared for expression of NLRP1, NLRP3, inflammasome-associated genes, and ATG4-family/core autophagy genes. The primary analysis will compare NLRP1-high and NLRP1-low monocytes across age/frailty groups to determine whether frailty is associated with altered inflammasome-autophagy signaling in innate immune cells.
+
+This project serves as a practical application to learn single cell analysis with bioconductor within R-Studio. While all code is written by myself, AI served to help provide an outline for analysis and was a crital agent for guidance and debugging throughout the process. 
